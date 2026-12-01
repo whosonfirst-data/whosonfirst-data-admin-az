@@ -30,188 +30,20 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":10.0,
-    "name:azb_x_preferred":[
-        "\u0635\u0627\u0628\u06cc\u0631\u0622\u0628\u0627\u062f \u0631\u0627\u06cc\u0648\u0646\u0648"
-    ],
-    "name:aze_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:aze_x_variant":[
-        "Sabirabad rayonu"
-    ],
-    "name:ben_x_preferred":[
-        "\u09b8\u09be\u09ac\u09bf\u09b0\u09be\u09ac\u09be\u09a6 \u099c\u09c7\u09b2\u09be"
-    ],
-    "name:bre_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:bul_x_preferred":[
-        "\u0421\u0430\u0431\u0438\u0440\u0430\u0431\u0430\u0434"
-    ],
-    "name:ceb_x_preferred":[
-        "Sabirabad Rayon"
-    ],
-    "name:ces_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:che_x_preferred":[
-        "\u0421\u0430\u0431\u0438\u0440\u0430\u0431\u0430\u0434\u0430\u043d \u043a\u04c0\u043e\u0448\u0442"
-    ],
-    "name:crh_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:dan_x_preferred":[
-        "Sabirabad District"
-    ],
-    "name:deu_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:ell_x_preferred":[
-        "\u03a3\u03b1\u03bc\u03c0\u03b9\u03c1\u03b1\u03bc\u03c0\u03ac\u03bd\u03c4"
-    ],
     "name:eng_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:eng_x_variant":[
-        "Sabirabad District"
-    ],
-    "name:est_x_preferred":[
-        "Sabirabadi rajoon"
-    ],
-    "name:fas_x_preferred":[
-        "\u0634\u0647\u0631\u0633\u062a\u0627\u0646 \u0635\u0627\u0628\u0631\u0622\u0628\u0627\u062f"
-    ],
-    "name:fin_x_preferred":[
-        "Sabirabadin piirikunta"
-    ],
-    "name:fra_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:guj_x_preferred":[
-        "\u0ab8\u0aac\u0ab0\u0abe\u0aac\u0abe\u0aa6 \u0a9c\u0abf\u0ab2\u0acd\u0ab2\u0acb"
+        "Shirvan"
     ],
     "name:heb_x_preferred":[
         "\u05e1\u05d0\u05d1\u05d9\u05e8\u05d0\u05d1\u05d0\u05d3"
     ],
-    "name:hin_x_preferred":[
-        "\u0938\u092c\u0940\u0930\u093e\u092c\u093e\u0926 \u091c\u093f\u0932\u093e"
-    ],
-    "name:hrv_x_preferred":[
-        "Sabirabadski rajon"
-    ],
-    "name:hun_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:ind_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30b5\u30d3\u30e9\u30d0\u30c9\u770c"
-    ],
-    "name:kaa_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:kan_x_preferred":[
-        "\u0cb8\u0cac\u0cc0\u0cb0\u0cbe\u0cac\u0cbe\u0ca6\u0ccd \u0c9c\u0cbf\u0cb2\u0ccd\u0cb2\u0cc6"
-    ],
-    "name:kat_x_preferred":[
-        "\u10e1\u10d0\u10d1\u10d8\u10e0\u10d0\u10d1\u10d0\u10d3\u10d8\u10e1 \u10e0\u10d0\u10d8\u10dd\u10dc\u10d8"
-    ],
     "name:kor_x_preferred":[
         "\uc0ac\ube44\ub77c\ubc14\ud2b8 \uad6c"
-    ],
-    "name:kor_x_variant":[
-        "\uc0ac\ube44\ub77c\ubc14\ud2b8\uad6c"
-    ],
-    "name:lav_x_preferred":[
-        "Sabirabadas rajons"
-    ],
-    "name:lit_x_preferred":[
-        "Sabirabado apskritis"
-    ],
-    "name:mal_x_preferred":[
-        "\u0d38\u0d3e\u0d2c\u0d3f\u0d31\u0d3e\u0d2c\u0d3e\u0d26\u0d4d \u0d1c\u0d3f\u0d32\u0d4d\u0d32"
-    ],
-    "name:mar_x_preferred":[
-        "\u0938\u092c\u093f\u0930\u093e\u092c\u093e\u0926 \u091c\u093f\u0932\u094d\u0939\u093e"
-    ],
-    "name:mkd_x_preferred":[
-        "\u0421\u0430\u0431\u0438\u0440\u0430\u0431\u0430\u0434"
-    ],
-    "name:msa_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:nld_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:nob_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:oss_x_preferred":[
-        "\u0421\u0430\u0431\u0438\u0440\u0430\u0431\u0430\u0434\u044b \u0440\u0430\u0439\u043e\u043d"
-    ],
-    "name:pnb_x_preferred":[
-        "\u0636\u0644\u0639 \u0635\u0627\u0628\u0631\u0622\u0628\u0627\u062f"
-    ],
-    "name:pol_x_preferred":[
-        "Rejon Sabirabad"
-    ],
-    "name:por_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:rus_x_preferred":[
-        "\u0421\u0430\u0431\u0438\u0440\u0430\u0431\u0430\u0434\u0441\u043a\u0438\u0439 \u0440\u0430\u0439\u043e\u043d"
-    ],
-    "name:sin_x_preferred":[
-        "\u0dc3\u0db6\u0dd2\u0dbb\u0dcf\u0db6\u0dcf\u0daf\u0dca \u0daf\u0dd2\u0dc3\u0dca\u0dad\u0dca\u200d\u0dbb\u0dd2\u0d9a\u0dca\u0d9a\u0dba"
-    ],
-    "name:spa_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:sqi_x_preferred":[
-        "Sabirabad"
-    ],
-    "name:srp_x_preferred":[
-        "\u0421\u0430\u0431\u0438\u0440\u0430\u0431\u0430\u0434\u0441\u043a\u0438 \u0440\u0435\u0458\u043e\u043d"
-    ],
-    "name:sun_x_preferred":[
-        "Rayon Sabirabad"
-    ],
-    "name:swe_x_preferred":[
-        "Sabirabad Rayonu"
-    ],
-    "name:tam_x_preferred":[
-        "\u0b9a\u0bbe\u0baa\u0bbf\u0bb0\u0baa\u0b9f\u0bcd \u0bae\u0bbe\u0bb5\u0b9f\u0bcd\u0b9f\u0bae\u0bcd"
-    ],
-    "name:tel_x_preferred":[
-        "\u0c38\u0c2c\u0c40\u0c30\u0c3e\u0c2c\u0c3e\u0c26\u0c4d \u0c1c\u0c3f\u0c32\u0c4d\u0c32\u0c3e"
-    ],
-    "name:tgk_x_preferred":[
-        "\u041d\u043e\u04b3\u0438\u044f\u0438 \u0421\u043e\u0431\u0438\u0440\u043e\u0431\u043e\u0434"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e40\u0e02\u0e15\u0e0b\u0e32\u0e1a\u0e35\u0e23\u0e32\u0e1a\u0e31\u0e14"
-    ],
-    "name:tur_x_preferred":[
-        "Sabirabad Rayonu"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0421\u0430\u0431\u0456\u0440\u0430\u0431\u0430\u0434\u0441\u044c\u043a\u0438\u0439 \u0440\u0430\u0439\u043e\u043d"
     ],
     "name:und_x_variant":[
         "Sabirabadskiy Rayon"
     ],
     "name:vie_x_preferred":[
         "Shirvan"
-    ],
-    "name:vie_x_variant":[
-        "Sabirabad"
-    ],
-    "name:war_x_preferred":[
-        "Sabirabad Rayon"
-    ],
-    "name:zho_x_preferred":[
-        "\u85a9\u6bd4\u62c9\u5df4\u5fb7\u5340"
     ],
     "qs:a0":"Azerbaijan",
     "qs:a0_lc":"AZ",
@@ -252,13 +84,13 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fips:code":"AJ07",
-        "gn:id":147284,
+        "gn:id":148565,
         "gp:id":20070281,
         "hasc:id":"AZ.AB",
         "iso:code":"AZ-SR",
         "iso:id":"AZ-SR",
         "qs_pg:id":49487,
-        "wd:id":"Q382132",
+        "wd:id":"Q241116",
         "wk:page":"Sabirabad District"
     },
     "wof:concordances_official":"iso:code",
@@ -282,7 +114,7 @@
     "wof:lang_x_spoken":[
         "aze"
     ],
-    "wof:lastmodified":1695884853,
+    "wof:lastmodified":1796118347,
     "wof:name":"Shirvan",
     "wof:parent_id":1108808627,
     "wof:placetype":"region",
